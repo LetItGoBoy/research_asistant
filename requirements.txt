@@ -1,0 +1,5 @@
+playwright>=1.44
+openai>=1.30
+pyyaml>=6.0
+pandas>=2.0
+openpyxl>=3.1
